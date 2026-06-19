@@ -1,339 +1,224 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Audit Review Control for Odoo 19</title>
-    <style>
-        :root {
-            --brand: #714b67;
-            --brand-dark: #4d3347;
-            --accent: #16b8a6;
-            --ink: #17212b;
-            --muted: #5f6b76;
-            --soft: #f5f2f5;
-            --line: #e7e0e5;
-            --white: #ffffff;
-        }
-        * { box-sizing: border-box; }
-        body {
-            margin: 0;
-            color: var(--ink);
-            background: var(--white);
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-            line-height: 1.6;
-        }
-        .page { max-width: 1180px; margin: 0 auto; padding: 24px; }
-        .hero {
-            overflow: hidden;
-            border-radius: 24px;
-            padding: 64px 56px;
-            color: var(--white);
-            background: linear-gradient(135deg, var(--brand-dark), var(--brand) 58%, #8d6883);
-            box-shadow: 0 18px 45px rgba(77, 51, 71, 0.22);
-        }
-        .eyebrow {
-            display: inline-block;
-            margin-bottom: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.32);
-            border-radius: 999px;
-            padding: 7px 14px;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-        h1, h2, h3, p { margin-top: 0; }
-        h1 { max-width: 820px; margin-bottom: 18px; font-size: 48px; line-height: 1.12; }
-        h2 { margin-bottom: 14px; color: var(--brand-dark); font-size: 32px; line-height: 1.2; }
-        h3 { margin-bottom: 8px; color: var(--brand-dark); font-size: 19px; }
-        .hero p { max-width: 760px; margin-bottom: 24px; color: #f4edf2; font-size: 19px; }
-        .badges { display: flex; flex-wrap: wrap; gap: 10px; }
-        .badge {
-            border-radius: 10px;
-            padding: 8px 12px;
-            color: var(--brand-dark);
-            background: var(--white);
-            font-size: 14px;
-            font-weight: 700;
-        }
-        .section { padding: 64px 8px 0; }
-        .section-intro { max-width: 790px; margin-bottom: 28px; color: var(--muted); font-size: 17px; }
-        .grid { display: grid; gap: 20px; }
-        .features { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-        .feature {
-            border: 1px solid var(--line);
-            border-radius: 16px;
-            padding: 24px;
-            background: var(--white);
-            box-shadow: 0 8px 22px rgba(31, 25, 30, 0.06);
-        }
-        .feature-number {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 38px;
-            height: 38px;
-            margin-bottom: 14px;
-            border-radius: 11px;
-            color: var(--white);
-            background: var(--brand);
-            font-weight: 800;
-        }
-        .feature p, .card p { margin-bottom: 0; color: var(--muted); font-size: 14px; }
-        .workflow {
-            display: grid;
-            grid-template-columns: repeat(7, auto);
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            border-radius: 18px;
-            padding: 24px;
-            color: var(--brand-dark);
-            background: var(--soft);
-        }
-        .workflow-step {
-            min-width: 128px;
-            border: 1px solid var(--line);
-            border-radius: 12px;
-            padding: 13px 16px;
-            text-align: center;
-            background: var(--white);
-            font-size: 14px;
-            font-weight: 700;
-        }
-        .workflow-arrow { color: var(--accent); font-size: 22px; font-weight: 900; }
-        .shot {
-            overflow: hidden;
-            border: 1px solid var(--line);
-            border-radius: 18px;
-            background: #202430;
-            box-shadow: 0 14px 34px rgba(29, 24, 28, 0.13);
-        }
-        .shot img { display: block; width: 100%; height: auto; }
-        .shot-caption { padding: 14px 18px; color: var(--white); background: #272b38; font-size: 14px; }
-        .gallery-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-        .gallery-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        .card {
-            border: 1px solid var(--line);
-            border-radius: 14px;
-            padding: 22px;
-            background: var(--soft);
-        }
-        .documents { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-        .security {
-            display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            gap: 28px;
-            align-items: center;
-            border: 1px solid var(--line);
-            border-radius: 20px;
-            padding: 34px;
-            background: linear-gradient(135deg, #faf8fa, #f2edf1);
-        }
-        .security ul { margin: 0; padding-left: 20px; color: var(--muted); }
-        .footer {
-            margin-top: 64px;
-            border-radius: 20px;
-            padding: 34px;
-            text-align: center;
-            color: var(--white);
-            background: var(--brand-dark);
-        }
-        .footer h2 { color: var(--white); }
-        .footer p { margin-bottom: 6px; color: #eadfe7; }
-        .footer a { color: #ffffff; font-weight: 700; }
-        @media (max-width: 900px) {
-            .features, .documents { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .gallery-3 { grid-template-columns: 1fr; }
-            .workflow { grid-template-columns: 1fr; }
-            .workflow-arrow { transform: rotate(90deg); text-align: center; }
-            .security { grid-template-columns: 1fr; }
-        }
-        @media (max-width: 640px) {
-            .page { padding: 12px; }
-            .hero { padding: 42px 26px; border-radius: 18px; }
-            h1 { font-size: 36px; }
-            h2 { font-size: 27px; }
-            .features, .gallery-2, .documents { grid-template-columns: 1fr; }
-            .section { padding-top: 46px; }
-        }
-    </style>
-</head>
-<body>
-    <main class="page">
-        <header class="hero">
-            <span class="eyebrow">Flous Flow · Odoo 19</span>
-            <h1>Audit Review Control</h1>
-            <p>
-                A controlled internal audit workflow for accounting, inventory,
-                manufacturing, and purchase documents—with clear decisions,
-                correction ownership, immutable evidence, and measurable performance.
+<section class="oe_container">
+    <div class="oe_row oe_spaced" style="background-color:#714b67; border-radius:12px; padding:40px 32px; text-align:center;">
+        <p style="color:#eadfe7; font-size:14px; font-weight:600; letter-spacing:1px; margin:0 0 12px 0; text-transform:uppercase;">
+            Flous Flow &#183; Odoo 19
+        </p>
+        <h2 class="oe_slogan" style="color:#ffffff; font-size:42px; margin:0 0 16px 0;">
+            Audit Review Control
+        </h2>
+        <h3 class="oe_slogan" style="color:#ffffff; font-size:20px; font-weight:400; line-height:1.6; margin:0 auto 24px auto; max-width:820px;">
+            Controlled internal audit, correction ownership, immutable evidence,
+            and measurable performance for Odoo business documents.
+        </h3>
+        <p style="color:#ffffff; font-size:15px; margin:0;">
+            <strong>Odoo 19</strong>
+            &#160; &#183; &#160; Multi-company ready
+            &#160; &#183; &#160; Arabic translation
+            &#160; &#183; &#160; OPL-1
+        </p>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#714b67;">Built for accountable review</h2>
+        <h3 class="oe_slogan" style="font-size:18px; font-weight:400; line-height:1.6;">
+            Replace informal approvals and scattered comments with a consistent
+            process that preserves the full history of every audit decision.
+        </h3>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6" style="border:1px solid #e5e7eb; border-radius:8px; padding:24px;">
+            <h3 style="color:#714b67; margin-top:0;">01 &#183; Review control</h3>
+            <p style="font-size:15px; line-height:1.6; margin-bottom:0;">
+                One Auditing action for Pass and Not Pass decisions across supported documents.
             </p>
-            <div class="badges">
-                <span class="badge">Odoo 19</span>
-                <span class="badge">Multi-company ready</span>
-                <span class="badge">Arabic translation</span>
-                <span class="badge">OPL-1</span>
-            </div>
-        </header>
-
-        <section class="section">
-            <h2>Built for accountable review</h2>
-            <p class="section-intro">
-                Replace informal approvals and scattered comments with a consistent
-                review process that protects operational documents and preserves the
-                full history of every audit decision.
+        </div>
+        <div class="oe_span6" style="border:1px solid #e5e7eb; border-radius:8px; padding:24px;">
+            <h3 style="color:#714b67; margin-top:0;">02 &#183; Correction workflow</h3>
+            <p style="font-size:15px; line-height:1.6; margin-bottom:0;">
+                Assign correction responsibility, deadlines, and controlled re-review requests.
             </p>
-            <div class="grid features">
-                <article class="feature">
-                    <span class="feature-number">01</span>
-                    <h3>Review control</h3>
-                    <p>One Auditing action for Pass and Not Pass decisions across supported documents.</p>
-                </article>
-                <article class="feature">
-                    <span class="feature-number">02</span>
-                    <h3>Correction workflow</h3>
-                    <p>Assign correction responsibility, deadlines, and controlled re-review requests.</p>
-                </article>
-                <article class="feature">
-                    <span class="feature-number">03</span>
-                    <h3>Audit evidence</h3>
-                    <p>Keep immutable logs, reviewer notes, chatter messages, activities, and attachments.</p>
-                </article>
-                <article class="feature">
-                    <span class="feature-number">04</span>
-                    <h3>Performance insight</h3>
-                    <p>Track error rates, first-pass results, correction time, and reviewer performance.</p>
-                </article>
-            </div>
-        </section>
-
-        <section class="section">
-            <h2>A clear end-to-end workflow</h2>
-            <p class="section-intro">
-                Every document moves through explicit states, making ownership and the
-                next required action visible to reviewers and responsible users.
+        </div>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6" style="border:1px solid #e5e7eb; border-radius:8px; padding:24px;">
+            <h3 style="color:#714b67; margin-top:0;">03 &#183; Audit evidence</h3>
+            <p style="font-size:15px; line-height:1.6; margin-bottom:0;">
+                Keep immutable logs, reviewer notes, chatter messages, activities, and attachments.
             </p>
-            <div class="workflow" aria-label="Audit review workflow">
-                <div class="workflow-step">Pending Review</div>
-                <div class="workflow-arrow">→</div>
-                <div class="workflow-step">Pass / Not Pass</div>
-                <div class="workflow-arrow">→</div>
-                <div class="workflow-step">Correction</div>
-                <div class="workflow-arrow">→</div>
-                <div class="workflow-step">Re-review</div>
-            </div>
-        </section>
-
-        <section class="section">
-            <h2>Review queues that keep work moving</h2>
-            <p class="section-intro">
-                Dedicated queues help reviewers focus on pending work, rejected
-                documents, and transactions waiting for another review.
+        </div>
+        <div class="oe_span6" style="border:1px solid #e5e7eb; border-radius:8px; padding:24px;">
+            <h3 style="color:#714b67; margin-top:0;">04 &#183; Performance insight</h3>
+            <p style="font-size:15px; line-height:1.6; margin-bottom:0;">
+                Track error rates, first-pass results, correction time, and reviewer performance.
             </p>
-            <figure class="shot">
-                <img src="images/pending_reviews_screenshot.png" alt="Audit Review pending accounting reviews queue in Odoo 19">
-                <figcaption class="shot-caption">Pending accounting reviews with due dates, totals, and document status.</figcaption>
-            </figure>
-        </section>
+        </div>
+    </div>
+</section>
 
-        <section class="section">
-            <h2>Visible, unambiguous review states</h2>
-            <p class="section-intro">
-                Status ribbons and audit fields make the document's control state clear
-                without hiding the native Odoo workflow.
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#714b67;">A clear end-to-end workflow</h2>
+        <h3 class="oe_slogan" style="font-size:18px; font-weight:400;">
+            Explicit states make ownership and the next required action visible.
+        </h3>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6" style="background-color:#ffffff; border-left:4px solid #714b67; padding:20px;">
+            <h3 style="color:#714b67; margin-top:0;">1. Pending Review</h3>
+            <p style="margin-bottom:0;">Documents enter dedicated reviewer queues.</p>
+        </div>
+        <div class="oe_span6" style="background-color:#ffffff; border-left:4px solid #714b67; padding:20px;">
+            <h3 style="color:#714b67; margin-top:0;">2. Pass or Not Pass</h3>
+            <p style="margin-bottom:0;">The reviewer records a controlled decision.</p>
+        </div>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6" style="background-color:#ffffff; border-left:4px solid #16a394; padding:20px;">
+            <h3 style="color:#714b67; margin-top:0;">3. Correction</h3>
+            <p style="margin-bottom:0;">The responsible user corrects the rejected document.</p>
+        </div>
+        <div class="oe_span6" style="background-color:#ffffff; border-left:4px solid #16a394; padding:20px;">
+            <h3 style="color:#714b67; margin-top:0;">4. Re-review</h3>
+            <p style="margin-bottom:0;">The document returns to the reviewer with full history.</p>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#714b67;">Review queues that keep work moving</h2>
+        <h3 class="oe_slogan" style="font-size:18px; font-weight:400;">
+            Focus reviewers on pending work, rejected documents, and pending re-reviews.
+        </h3>
+        <div class="oe_demo oe_picture oe_screenshot">
+            <img class="oe_picture oe_screenshot" src="images/pending_reviews_screenshot.png" alt="Audit Review pending accounting reviews queue in Odoo 19" style="height:auto; max-width:100%; width:100%;" />
+        </div>
+        <p style="color:#6b7280; font-size:14px; text-align:center;">
+            Pending accounting reviews with due dates, totals, and document status.
+        </p>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#714b67;">Visible review states</h2>
+        <h3 class="oe_slogan" style="font-size:18px; font-weight:400;">
+            Status ribbons make the control state clear without replacing the native Odoo workflow.
+        </h3>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6">
+            <img class="oe_picture oe_screenshot" src="images/review_passed.png" alt="Passed accounting journal entry with green PASS audit ribbon" style="height:auto; max-width:100%; width:100%;" />
+            <h3 style="color:#714b67; text-align:center;">Passed on first review</h3>
+        </div>
+        <div class="oe_span6">
+            <img class="oe_picture oe_screenshot" src="images/review_accepted_after_correction.png" alt="Accounting entry accepted after correction with blue ACCEPTED ribbon" style="height:auto; max-width:100%; width:100%;" />
+            <h3 style="color:#714b67; text-align:center;">Accepted after correction</h3>
+        </div>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_demo oe_picture oe_screenshot">
+            <img class="oe_picture oe_screenshot" src="images/review_not_passed.png" alt="Rejected accounting entry open for correction with red NOT PASS ribbon" style="height:auto; max-width:100%; width:100%;" />
+        </div>
+        <h3 style="color:#714b67; text-align:center;">Not passed and opened for correction</h3>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#714b67;">Controlled correction and re-review</h2>
+        <h3 class="oe_slogan" style="font-size:18px; font-weight:400;">
+            Responsible users request another review while the chatter keeps the evidence trail.
+        </h3>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6">
+            <img class="oe_picture oe_screenshot" src="images/request_re_review.png" alt="Request Re-review action and audit changes recorded in Odoo chatter" style="height:auto; max-width:100%; width:100%;" />
+            <h3 style="color:#714b67; text-align:center;">Re-review with complete history</h3>
+        </div>
+        <div class="oe_span6">
+            <img class="oe_picture oe_screenshot" src="images/rejected_documents.png" alt="Rejected accounting documents queue in Audit Review Control" style="height:auto; max-width:100%; width:100%;" />
+            <h3 style="color:#714b67; text-align:center;">Focused rejected-document queue</h3>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6 text-justify oe_mt32">
+            <h2 style="color:#714b67;">Separation of duties</h2>
+            <p style="font-size:16px; line-height:1.7;">
+                Separate daily users, auditors, reviewers, and audit managers so
+                visibility and override authority are granted deliberately.
             </p>
-            <div class="grid gallery-3">
-                <figure class="shot">
-                    <img src="images/review_passed.png" alt="Passed accounting journal entry with green PASS audit ribbon">
-                    <figcaption class="shot-caption">Passed on the first review.</figcaption>
-                </figure>
-                <figure class="shot">
-                    <img src="images/review_accepted_after_correction.png" alt="Accounting entry accepted after correction with blue ACCEPTED ribbon">
-                    <figcaption class="shot-caption">Accepted after a controlled correction cycle.</figcaption>
-                </figure>
-                <figure class="shot">
-                    <img src="images/review_not_passed.png" alt="Rejected accounting entry open for correction with red NOT PASS ribbon">
-                    <figcaption class="shot-caption">Not passed and opened for correction.</figcaption>
-                </figure>
-            </div>
-        </section>
+            <ul style="font-size:15px; line-height:1.9;">
+                <li>Audit User for operational access</li>
+                <li>Auditor and Audit Reviewer for controlled decisions</li>
+                <li>Audit Manager for configuration and approved overrides</li>
+            </ul>
+        </div>
+        <div class="oe_span6">
+            <img class="oe_picture oe_screenshot" src="images/security_roles.png" alt="Odoo access rights showing Audit User, Auditor, Audit Reviewer, and Audit Manager roles" style="height:auto; max-width:100%; width:100%;" />
+        </div>
+    </div>
+</section>
 
-        <section class="section">
-            <h2>Controlled correction and re-review</h2>
-            <p class="section-intro">
-                The responsible user can request re-review after correction while the
-                chatter keeps a readable evidence trail of status and field changes.
-            </p>
-            <div class="grid gallery-2">
-                <figure class="shot">
-                    <img src="images/request_re_review.png" alt="Request Re-review action and audit changes recorded in Odoo chatter">
-                    <figcaption class="shot-caption">Responsible-user re-review request with full chatter history.</figcaption>
-                </figure>
-                <figure class="shot">
-                    <img src="images/rejected_documents.png" alt="Rejected accounting documents queue in Audit Review Control">
-                    <figcaption class="shot-caption">A focused queue for rejected documents requiring attention.</figcaption>
-                </figure>
-            </div>
-        </section>
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#714b67;">Reporting and error taxonomy</h2>
+        <h3 class="oe_slogan" style="font-size:18px; font-weight:400;">
+            Measure audit performance and classify findings consistently.
+        </h3>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6">
+            <img class="oe_picture oe_screenshot" src="images/performance_reporting.png" alt="Audit performance pivot report with reviewed and rejected transaction measures" style="height:auto; max-width:100%; width:100%;" />
+            <h3 style="color:#714b67; text-align:center;">Reviewer performance analysis</h3>
+        </div>
+        <div class="oe_span6">
+            <img class="oe_picture oe_screenshot" src="images/error_categories.png" alt="Configurable audit error categories with severity and applicable model" style="height:auto; max-width:100%; width:100%;" />
+            <h3 style="color:#714b67; text-align:center;">Configurable error categories</h3>
+        </div>
+    </div>
+</section>
 
-        <section class="section">
-            <h2>Separation of duties</h2>
-            <div class="security">
-                <div>
-                    <h3>Purpose-built audit roles</h3>
-                    <p class="section-intro">
-                        Separate daily users, auditors, reviewers, and audit managers so
-                        review visibility and override authority are granted deliberately.
-                    </p>
-                    <ul>
-                        <li>Audit User for operational access</li>
-                        <li>Auditor and Audit Reviewer for controlled decisions</li>
-                        <li>Audit Manager for configuration and approved overrides</li>
-                    </ul>
-                </div>
-                <figure class="shot">
-                    <img src="images/security_roles.png" alt="Odoo user access rights showing Audit User, Auditor, Audit Reviewer, and Audit Manager roles">
-                    <figcaption class="shot-caption">Dedicated security groups in standard Odoo access rights.</figcaption>
-                </figure>
-            </div>
-        </section>
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#714b67;">Supported operational documents</h2>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6" style="background-color:#ffffff; border-left:4px solid #714b67; padding:20px;">
+            <h3 style="color:#714b67; margin-top:0;">Accounting</h3>
+            <p style="margin-bottom:0;">Journal entries, invoices, bills, credit notes, and related documents.</p>
+        </div>
+        <div class="oe_span6" style="background-color:#ffffff; border-left:4px solid #714b67; padding:20px;">
+            <h3 style="color:#714b67; margin-top:0;">Inventory</h3>
+            <p style="margin-bottom:0;">Stock pickings with responsible-user routing and reset controls.</p>
+        </div>
+    </div>
+    <div class="oe_row oe_spaced">
+        <div class="oe_span6" style="background-color:#ffffff; border-left:4px solid #16a394; padding:20px;">
+            <h3 style="color:#714b67; margin-top:0;">Manufacturing</h3>
+            <p style="margin-bottom:0;">Manufacturing orders with correction and re-review controls.</p>
+        </div>
+        <div class="oe_span6" style="background-color:#ffffff; border-left:4px solid #16a394; padding:20px;">
+            <h3 style="color:#714b67; margin-top:0;">Purchase</h3>
+            <p style="margin-bottom:0;">Purchase orders through the compatible workflow extension.</p>
+        </div>
+    </div>
+</section>
 
-        <section class="section">
-            <h2>Reporting and configurable error taxonomy</h2>
-            <p class="section-intro">
-                Convert audit activity into measurable control information and classify
-                findings consistently across teams and companies.
-            </p>
-            <div class="grid gallery-2">
-                <figure class="shot">
-                    <img src="images/performance_reporting.png" alt="Audit performance pivot report with reviewed and rejected transaction measures">
-                    <figcaption class="shot-caption">Performance analysis by reviewer, outcome, and correction efficiency.</figcaption>
-                </figure>
-                <figure class="shot">
-                    <img src="images/error_categories.png" alt="Configurable audit error categories with severity and applicable model">
-                    <figcaption class="shot-caption">Reusable error categories with severity and optional model scope.</figcaption>
-                </figure>
-            </div>
-        </section>
+<section class="oe_container">
+    <div class="oe_row oe_spaced" style="background-color:#4d3347; border-radius:10px; padding:30px; text-align:center;">
+        <h2 class="oe_slogan" style="color:#ffffff; margin-top:0;">Professional controls for growing businesses</h2>
+        <p style="color:#ffffff; font-size:16px; margin-bottom:8px;">Developed and maintained by Flous Flow.</p>
+        <p style="margin-bottom:0;">
+            <a href="https://flousflow.com" style="color:#ffffff; font-weight:700;">flousflow.com</a>
+        </p>
+    </div>
+</section>
 
-        <section class="section">
-            <h2>Supported operational documents</h2>
-            <div class="grid documents">
-                <article class="card"><h3>Accounting</h3><p>Journal entries, invoices, bills, credit notes, and related accounting documents.</p></article>
-                <article class="card"><h3>Inventory</h3><p>Stock pickings with responsible-user routing and controlled reset handling.</p></article>
-                <article class="card"><h3>Manufacturing</h3><p>Manufacturing orders with audit states, correction, and re-review controls.</p></article>
-                <article class="card"><h3>Purchase</h3><p>Purchase orders through the preserved compatible workflow extension.</p></article>
-            </div>
-        </section>
-
-        <footer class="footer">
-            <h2>Professional controls for growing businesses</h2>
-            <p>Developed and maintained by Flous Flow.</p>
-            <p><a href="https://flousflow.com">flousflow.com</a></p>
-            <p>Copyright 2026 Flous Flow. All rights reserved.</p>
-        </footer>
-    </main>
-</body>
-</html>
+<section class="oe_container oe_separator">
+</section>
