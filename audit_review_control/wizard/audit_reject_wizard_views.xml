@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_audit_reject_wizard_form" model="ir.ui.view">
+        <field name="name">audit.reject.wizard.form</field>
+        <field name="model">audit.reject.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Audit Review">
+                <group>
+                    <field name="result" widget="radio"/>
+                    <field name="error_category_id" invisible="result != 'not_pass'"/>
+                    <field name="severity" invisible="result != 'not_pass'"/>
+                    <field name="rejection_comment" string="Review Comment" required="result == 'not_pass'" invisible="result != 'not_pass'"/>
+                    <field name="reason" invisible="1"/>
+                </group>
+                <footer>
+                    <button name="action_confirm_review" string="Apply" type="object" class="btn-primary"/>
+                    <button string="Cancel" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_audit_review_root" name="Audit Review" groups="audit_review_control.group_audit_user"/>
+    <menuitem id="menu_audit_pending_reviews" name="Pending Reviews" parent="menu_audit_review_root" sequence="5"/>
+    <menuitem id="menu_audit_rejected_documents" name="Rejected Documents" parent="menu_audit_review_root" sequence="6"/>
+    <menuitem id="menu_audit_pending_re_reviews" name="Pending Re-reviews" parent="menu_audit_review_root" sequence="7"/>
+    <menuitem id="menu_audit_review_reports" name="Reports" parent="menu_audit_review_root" sequence="10"/>
+    <menuitem id="menu_audit_review_config" name="Configuration" parent="menu_audit_review_root" sequence="20" groups="audit_review_control.group_audit_manager"/>
+
+    <record id="action_audit_pending_account_moves" model="ir.actions.act_window">
+        <field name="name">Pending Accounting Reviews</field>
+        <field name="res_model">account.move</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('audit_review_state', 'in', ['not_reviewed', 'review_invalidated'])]</field>
+    </record>
+
+    <record id="action_audit_pending_stock_pickings" model="ir.actions.act_window">
+        <field name="name">Pending Stock Reviews</field>
+        <field name="res_model">stock.picking</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('audit_review_state', 'in', ['not_reviewed', 'review_invalidated'])]</field>
+    </record>
+
+    <record id="action_audit_pending_mrp_productions" model="ir.actions.act_window">
+        <field name="name">Pending Manufacturing Reviews</field>
+        <field name="res_model">mrp.production</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('audit_review_state', 'in', ['not_reviewed', 'review_invalidated'])]</field>
+    </record>
+
+    <record id="action_audit_rejected_account_moves" model="ir.actions.act_window">
+        <field name="name">Rejected Accounting Documents</field>
+        <field name="res_model">account.move</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('audit_review_state', 'in', ['not_passed', 'open_for_correction'])]</field>
+    </record>
+
+    <record id="action_audit_rejected_stock_pickings" model="ir.actions.act_window">
+        <field name="name">Rejected Stock Documents</field>
+        <field name="res_model">stock.picking</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('audit_review_state', 'in', ['not_passed', 'open_for_correction'])]</field>
+    </record>
+
+    <record id="action_audit_rejected_mrp_productions" model="ir.actions.act_window">
+        <field name="name">Rejected Manufacturing Documents</field>
+        <field name="res_model">mrp.production</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('audit_review_state', 'in', ['not_passed', 'open_for_correction'])]</field>
+    </record>
+
+    <record id="action_audit_pending_rereview_account_moves" model="ir.actions.act_window">
+        <field name="name">Accounting Pending Re-reviews</field>
+        <field name="res_model">account.move</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('audit_review_state', '=', 'pending_re_review')]</field>
+    </record>
+
+    <record id="action_audit_pending_rereview_stock_pickings" model="ir.actions.act_window">
+        <field name="name">Stock Pending Re-reviews</field>
+        <field name="res_model">stock.picking</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('audit_review_state', '=', 'pending_re_review')]</field>
+    </record>
+
+    <record id="action_audit_pending_rereview_mrp_productions" model="ir.actions.act_window">
+        <field name="name">Manufacturing Pending Re-reviews</field>
+        <field name="res_model">mrp.production</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('audit_review_state', '=', 'pending_re_review')]</field>
+    </record>
+
+    <menuitem id="menu_audit_pending_account_moves" name="Accounting" parent="menu_audit_pending_reviews"
+              action="audit_review_control.action_audit_pending_account_moves" sequence="10"/>
+    <menuitem id="menu_audit_pending_stock_pickings" name="Stock Transfers" parent="menu_audit_pending_reviews"
+              action="audit_review_control.action_audit_pending_stock_pickings" sequence="20"/>
+    <menuitem id="menu_audit_pending_mrp_productions" name="Manufacturing Orders" parent="menu_audit_pending_reviews"
+              action="audit_review_control.action_audit_pending_mrp_productions" sequence="30"/>
+
+    <menuitem id="menu_audit_rejected_account_moves" name="Accounting" parent="menu_audit_rejected_documents"
+              action="audit_review_control.action_audit_rejected_account_moves" sequence="10"/>
+    <menuitem id="menu_audit_rejected_stock_pickings" name="Stock Transfers" parent="menu_audit_rejected_documents"
+              action="audit_review_control.action_audit_rejected_stock_pickings" sequence="20"/>
+    <menuitem id="menu_audit_rejected_mrp_productions" name="Manufacturing Orders" parent="menu_audit_rejected_documents"
+              action="audit_review_control.action_audit_rejected_mrp_productions" sequence="30"/>
+
+    <menuitem id="menu_audit_pending_rereview_account_moves" name="Accounting" parent="menu_audit_pending_re_reviews"
+              action="audit_review_control.action_audit_pending_rereview_account_moves" sequence="10"/>
+    <menuitem id="menu_audit_pending_rereview_stock_pickings" name="Stock Transfers" parent="menu_audit_pending_re_reviews"
+              action="audit_review_control.action_audit_pending_rereview_stock_pickings" sequence="20"/>
+    <menuitem id="menu_audit_pending_rereview_mrp_productions" name="Manufacturing Orders" parent="menu_audit_pending_re_reviews"
+              action="audit_review_control.action_audit_pending_rereview_mrp_productions" sequence="30"/>
+
+    <menuitem id="menu_audit_performance_dashboard" name="Dashboard" parent="menu_audit_review_reports"
+              action="audit_review_control.action_audit_performance_dashboard" sequence="5"/>
+    <menuitem id="menu_audit_performance_report" name="Performance Reports" parent="menu_audit_review_reports"
+              action="audit_review_control.action_audit_performance_report" sequence="10"/>
+    <menuitem id="menu_audit_logs" name="Audit Logs" parent="menu_audit_review_reports"
+              action="audit_review_control.action_audit_review_logs" sequence="20"/>
+    <menuitem id="menu_audit_notes" name="Audit Notes" parent="menu_audit_review_reports"
+              action="audit_review_control.action_audit_review_notes" sequence="30"/>
+    <menuitem id="menu_audit_error_categories" name="Error Categories" parent="menu_audit_review_config"
+              action="audit_review_control.action_audit_error_categories" sequence="10"/>
+</odoo>

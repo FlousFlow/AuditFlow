@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_res_config_settings_audit_review_control" model="ir.ui.view">
+        <field name="name">res.config.settings.audit.review.control</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='account']" position="inside">
+                <block title="Audit Review Control">
+                    <setting string="Enable Audit Review">
+                        <field name="audit_enable_review"/>
+                    </setting>
+                    <setting string="Chatter Notifications">
+                        <field name="audit_enable_chatter_notifications"/>
+                    </setting>
+                    <setting string="Activities">
+                        <field name="audit_enable_activities"/>
+                    </setting>
+                    <setting string="Document Locking">
+                        <field name="audit_enable_document_locking"/>
+                    </setting>
+                    <setting string="Require Review Comment">
+                        <field name="audit_require_rejection_comment"/>
+                    </setting>
+                    <setting string="Error Categories">
+                        <field name="audit_enable_error_categories"/>
+                    </setting>
+                    <setting string="Severity">
+                        <field name="audit_enable_severity"/>
+                    </setting>
+                    <setting string="Accounting Documents">
+                        <field name="audit_enable_account_move"/>
+                    </setting>
+                    <setting string="Stock Pickings">
+                        <field name="audit_enable_stock_picking"/>
+                    </setting>
+                    <setting string="Manufacturing Orders">
+                        <field name="audit_enable_mrp_production"/>
+                    </setting>
+                    <setting string="Review Timing">
+                        <field name="audit_review_timing"/>
+                    </setting>
+                    <setting string="Warning-only Mode">
+                        <field name="audit_warning_only_mode"/>
+                    </setting>
+                    <setting string="Allow Reset for Unreviewed Documents">
+                        <field name="audit_allow_reset_unreviewed"/>
+                    </setting>
+                    <setting string="Block Reset for Reviewed Documents">
+                        <field name="audit_block_reset_reviewed"/>
+                    </setting>
+                    <setting string="Reset Invalidates Review">
+                        <field name="audit_reset_invalidates_review"/>
+                    </setting>
+                    <setting string="Audit Manager Override">
+                        <field name="audit_manager_override_allowed"/>
+                    </setting>
+                    <setting string="Override Reason Required">
+                        <field name="audit_override_reason_required"/>
+                    </setting>
+                    <setting string="Correction SLA">
+                        <field name="audit_correction_sla_hours"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="audit_error_missing_supporting_document" model="audit.error.category">
+        <field name="name">Missing supporting document</field>
+        <field name="code">missing_supporting_document</field>
+        <field name="severity">high</field>
+        <field name="is_missing_document">1</field>
+    </record>
+    <record id="audit_error_wrong_account" model="audit.error.category">
+        <field name="name">Wrong account</field>
+        <field name="code">wrong_account</field>
+        <field name="severity">high</field>
+    </record>
+    <record id="audit_error_wrong_tax" model="audit.error.category">
+        <field name="name">Wrong tax</field>
+        <field name="code">wrong_tax</field>
+        <field name="severity">high</field>
+    </record>
+    <record id="audit_error_wrong_analytic" model="audit.error.category">
+        <field name="name">Wrong analytic account/project</field>
+        <field name="code">wrong_analytic_account_project</field>
+        <field name="severity">medium</field>
+    </record>
+    <record id="audit_error_wrong_quantity" model="audit.error.category">
+        <field name="name">Wrong quantity</field>
+        <field name="code">wrong_quantity</field>
+        <field name="severity">medium</field>
+    </record>
+    <record id="audit_error_wrong_price" model="audit.error.category">
+        <field name="name">Wrong price</field>
+        <field name="code">wrong_price</field>
+        <field name="severity">medium</field>
+    </record>
+    <record id="audit_error_document_mismatch" model="audit.error.category">
+        <field name="name">Document mismatch</field>
+        <field name="code">document_mismatch</field>
+        <field name="severity">high</field>
+        <field name="is_missing_document">1</field>
+    </record>
+    <record id="audit_error_missing_purchase_order" model="audit.error.category">
+        <field name="name">Missing purchase order</field>
+        <field name="code">missing_purchase_order</field>
+        <field name="severity">critical</field>
+        <field name="is_missing_document">1</field>
+    </record>
+    <record id="audit_error_missing_stock_receipt" model="audit.error.category">
+        <field name="name">Missing stock receipt</field>
+        <field name="code">missing_stock_receipt</field>
+        <field name="severity">critical</field>
+        <field name="is_missing_document">1</field>
+    </record>
+    <record id="audit_error_manufacturing_consumption_variance" model="audit.error.category">
+        <field name="name">Manufacturing consumption variance</field>
+        <field name="code">manufacturing_consumption_variance</field>
+        <field name="severity">critical</field>
+    </record>
+</odoo>

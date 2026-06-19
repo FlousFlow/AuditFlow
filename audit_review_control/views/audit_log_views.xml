@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_audit_review_log_tree" model="ir.ui.view">
+        <field name="name">audit.review.log.tree</field>
+        <field name="model">audit.review.log</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0">
+                <field name="create_date"/>
+                <field name="action_type"/>
+                <field name="description"/>
+                <field name="res_model"/>
+                <field name="res_id"/>
+                <field name="res_name"/>
+                <field name="previous_audit_state"/>
+                <field name="new_audit_state"/>
+                <field name="error_severity"/>
+                <field name="responsible_user_id"/>
+                <field name="reviewer_id"/>
+                <field name="user_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_audit_review_log_search" model="ir.ui.view">
+        <field name="name">audit.review.log.search</field>
+        <field name="model">audit.review.log</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="description"/>
+                <field name="res_model"/>
+                <field name="res_name"/>
+                <field name="responsible_user_id"/>
+                <field name="reviewer_id"/>
+                <filter string="High Severity" name="high_severity" domain="[('error_severity', '=', 'high')]"/>
+                <filter string="Critical Errors" name="critical_errors" domain="[('error_severity', '=', 'critical')]"/>
+                <filter string="Pending Re-review" name="pending_re_review" domain="[('action_type', '=', 're_review_requested')]"/>
+                <filter string="Review Invalidated" name="review_invalidated" domain="[('action_type', '=', 'review_invalidated')]"/>
+                <group name="group_by">
+                    <filter string="Model" name="group_res_model" context="{'group_by': 'res_model'}"/>
+                    <filter string="Severity" name="group_severity" context="{'group_by': 'error_severity'}"/>
+                    <filter string="Reviewer" name="group_reviewer" context="{'group_by': 'reviewer_id'}"/>
+                    <filter string="Responsible User" name="group_responsible" context="{'group_by': 'responsible_user_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_audit_review_note_tree" model="ir.ui.view">
+        <field name="name">audit.review.note.tree</field>
+        <field name="model">audit.review.note</field>
+        <field name="arch" type="xml">
+            <list create="0" delete="0">
+                <field name="create_date"/>
+                <field name="note_type"/>
+                <field name="body"/>
+                <field name="res_model"/>
+                <field name="res_id"/>
+                <field name="user_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_audit_review_logs" model="ir.actions.act_window">
+        <field name="name">Audit Logs</field>
+        <field name="res_model">audit.review.log</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_audit_review_log_search"/>
+        <field name="context">{'create': 0}</field>
+    </record>
+
+    <record id="action_audit_review_notes" model="ir.actions.act_window">
+        <field name="name">Audit Notes</field>
+        <field name="res_model">audit.review.note</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'create': 0}</field>
+    </record>
+</odoo>

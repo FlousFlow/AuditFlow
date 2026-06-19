@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_audit_user" model="res.groups">
+        <field name="name">Audit User</field>
+    </record>
+
+    <record id="group_audit_reviewer" model="res.groups">
+        <field name="name">Audit Reviewer</field>
+        <field name="implied_ids" eval="[(4, ref('audit_review_control.group_audit_user'))]"/>
+    </record>
+
+    <record id="group_audit_manager" model="res.groups">
+        <field name="name">Audit Manager</field>
+        <field name="implied_ids" eval="[(4, ref('audit_review_control.group_audit_reviewer'))]"/>
+    </record>
+</odoo>

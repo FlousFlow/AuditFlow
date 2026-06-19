@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_audit_performance_report_tree" model="ir.ui.view">
+        <field name="name">audit.performance.report.tree</field>
+        <field name="model">audit.performance.report</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0">
+                <field name="document_name"/>
+                <field name="res_model"/>
+                <field name="company_id"/>
+                <field name="responsible_user_id"/>
+                <field name="reviewer_id"/>
+                <field name="error_category_id"/>
+                <field name="error_severity"/>
+                <field name="reviewed_date"/>
+                <field name="rejected_transactions"/>
+                <field name="first_pass_rate"/>
+                <field name="accepted_after_correction"/>
+                <field name="pending_re_review"/>
+                <field name="correction_time_hours"/>
+                <field name="corrected_within_sla"/>
+                <field name="missing_document_blocked"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_audit_performance_report_pivot" model="ir.ui.view">
+        <field name="name">audit.performance.report.pivot</field>
+        <field name="model">audit.performance.report</field>
+        <field name="arch" type="xml">
+            <pivot string="Audit Performance">
+                <field name="responsible_user_id" type="row"/>
+                <field name="reviewer_id" type="col"/>
+                <field name="reviewed_transactions" type="measure"/>
+                <field name="rejected_transactions" type="measure"/>
+                <field name="error_rate" type="measure"/>
+                <field name="first_pass_rate" type="measure"/>
+                <field name="accepted_after_correction" type="measure"/>
+                <field name="accepted_after_correction_rate" type="measure"/>
+                <field name="correction_time_hours" type="measure"/>
+                <field name="corrected_within_sla" type="measure"/>
+                <field name="pending_re_review" type="measure"/>
+                <field name="missing_document_blocked" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_audit_performance_report_graph" model="ir.ui.view">
+        <field name="name">audit.performance.report.graph</field>
+        <field name="model">audit.performance.report</field>
+        <field name="arch" type="xml">
+            <graph string="Audit Performance" type="bar">
+                <field name="responsible_user_id"/>
+                <field name="reviewed_transactions" type="measure"/>
+                <field name="rejected_transactions" type="measure"/>
+                <field name="accepted_after_correction" type="measure"/>
+                <field name="pending_re_review" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_audit_performance_report_search" model="ir.ui.view">
+        <field name="name">audit.performance.report.search</field>
+        <field name="model">audit.performance.report</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="document_name"/>
+                <field name="responsible_user_id"/>
+                <field name="reviewer_id"/>
+                <field name="error_category_id"/>
+                <field name="error_severity"/>
+                <field name="res_model"/>
+                <field name="company_id"/>
+                <field name="reviewed_date"/>
+                <filter string="Pending Re-review" name="pending_re_review" domain="[('pending_re_review', '>', 0)]"/>
+                <filter string="Rejected" name="rejected" domain="[('rejected_transactions', '>', 0)]"/>
+                <separator/>
+                <filter string="Group by Employee" name="group_employee" context="{'group_by': 'responsible_user_id'}"/>
+                <filter string="Group by Reviewer" name="group_reviewer" context="{'group_by': 'reviewer_id'}"/>
+                <filter string="Group by Category" name="group_category" context="{'group_by': 'error_category_id'}"/>
+                <filter string="Group by Severity" name="group_severity" context="{'group_by': 'error_severity'}"/>
+                <filter string="Group by Document Type" name="group_model" context="{'group_by': 'res_model'}"/>
+                <filter string="Group by Company" name="group_company" context="{'group_by': 'company_id'}"/>
+                <filter string="Group by Month" name="group_date" context="{'group_by': 'reviewed_date:month'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_audit_performance_report" model="ir.actions.act_window">
+        <field name="name">Audit Performance Reports</field>
+        <field name="res_model">audit.performance.report</field>
+        <field name="view_mode">pivot,graph,list</field>
+        <field name="search_view_id" ref="audit_review_control.view_audit_performance_report_search"/>
+        <field name="context">{'pivot_measures': ['reviewed_transactions', 'rejected_transactions', 'error_rate', 'first_pass_rate', 'accepted_after_correction', 'accepted_after_correction_rate', 'correction_time_hours', 'corrected_within_sla', 'pending_re_review', 'missing_document_blocked']}</field>
+    </record>
+</odoo>

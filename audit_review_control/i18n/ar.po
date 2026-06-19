@@ -1,0 +1,2013 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: audit_review_control 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-19 11:51+0000\n"
+"PO-Revision-Date: 2026-06-19 11:51+0000\n"
+"Last-Translator: Flous Flow\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/wizard/audit_attachment_delete_wizard.py:0
+msgid "A reason is required to delete locked attachments."
+msgstr "السبب مطلوب لحذف المرفقات المقفلة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/wizard/audit_reject_wizard.py:0
+msgid "A review comment is required when the result is Not Pass."
+msgstr "تعليق المراجعة مطلوب عند اختيار عدم الاجتياز."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "A review comment is required."
+msgstr "تعليق المراجعة مطلوب."
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "ACCEPTED"
+msgstr "مقبول"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__accepted_after_correction
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__accepted_after_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_review_state__accepted_after_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__accepted_after_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_review_state__accepted_after_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_review_state__accepted_after_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_review_state__accepted_after_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_review_state__accepted_after_correction
+msgid "Accepted After Correction"
+msgstr "مقبول بعد التصحيح"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__accepted_after_correction_rate
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__accepted_after_correction_rate
+msgid "Accepted After Correction Rate"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_pending_account_moves
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_pending_rereview_account_moves
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_rejected_account_moves
+msgid "Accounting"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Accounting Documents"
+msgstr "مستندات المحاسبة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_error_category__applicable_model__account_move
+msgid "Accounting Entries / Invoices"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_pending_rereview_account_moves
+msgid "Accounting Pending Re-reviews"
+msgstr "إعادة مراجعة محاسبية معلقة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/account_move.py:0
+msgid "Accounting document was reset to draft."
+msgstr "تم إرجاع المستند المحاسبي إلى مسودة."
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__action_type
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__action_type
+msgid "Action Type"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__active
+msgid "Active"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_manager_override_allowed
+msgid "Allow Audit Manager Reset Override"
+msgstr "السماح لمدير المراجعة بتجاوز الإرجاع"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_allow_reset_unreviewed
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Allow Reset for Unreviewed Documents"
+msgstr "السماح بإرجاع المستندات غير المراجعة إلى مسودة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "An error category is required."
+msgstr "تصنيف الخطأ مطلوب."
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__applicable_model
+msgid "Applicable Model"
+msgstr "النموذج المطبق"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_exception_action_wizard_form
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_reject_wizard_form
+msgid "Apply"
+msgstr "تطبيق"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_state__approved
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__approved
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_state__approved
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_state__approved
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_state__approved
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_state__approved
+msgid "Approved"
+msgstr "معتمد"
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_ir_attachment
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__attachment_id
+msgid "Attachment"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Attachment %s was locked after rejection"
+msgstr "تم قفل المرفق %s بعد الرفض"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__attachment_deleted
+msgid "Attachment Deleted"
+msgstr "تم حذف المرفق"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__attachment_locked
+msgid "Attachment Locked"
+msgstr "تم قفل المرفق"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_accepted_after_correction
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_accepted_after_correction
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_accepted_after_correction
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_accepted_after_correction
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_accepted_after_correction
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_accepted_after_correction
+msgid "Audit Accepted After Correction"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_attachment_lock_count
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_attachment_lock_count
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_attachment_lock_count
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_attachment_lock_count
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_attachment_lock_count
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_attachment_lock_count
+msgid "Audit Attachment Lock Count"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_can_request_re_review
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_can_request_re_review
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_can_request_re_review
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_can_request_re_review
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_can_request_re_review
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_can_request_re_review
+msgid "Audit Can Request Re Review"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_can_review
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_can_review
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_can_review
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_can_review
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_can_review
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_can_review
+msgid "Audit Can Review"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_corrected_within_sla
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_corrected_within_sla
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_corrected_within_sla
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_corrected_within_sla
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_corrected_within_sla
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_corrected_within_sla
+msgid "Audit Corrected Within Sla"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_correction_deadline
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_correction_deadline
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_correction_deadline
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_correction_deadline
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_correction_deadline
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_correction_deadline
+msgid "Audit Correction Deadline"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_correction_sla_hours
+msgid "Audit Correction SLA (Hours)"
+msgstr "مهلة تصحيح المراجعة (بالساعات)"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_correction_time_hours
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_correction_time_hours
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_correction_time_hours
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_correction_time_hours
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_correction_time_hours
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_correction_time_hours
+msgid "Audit Correction Time Hours"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_performance_dashboard
+msgid "Audit Dashboard"
+msgstr "لوحة متابعة المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_ir_attachment__audit_deleted_reason
+#: model:ir.model.fields,field_description:audit_review_control.field_product_document__audit_deleted_reason
+msgid "Audit Deleted Reason"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_audit_error_category
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_error_category_id
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_error_category_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_error_category_id
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_error_category_id
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_error_category_id
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_error_category_id
+msgid "Audit Error Category"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_error_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_error_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_error_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_error_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_error_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_error_severity
+msgid "Audit Error Severity"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_audit_exception_action_wizard
+msgid "Audit Exception Action Wizard"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_first_approved_at
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_first_approved_at
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_first_approved_at
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_first_approved_at
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_first_approved_at
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_first_approved_at
+msgid "Audit First Approved At"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_first_pass
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_first_pass
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_first_pass
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_first_pass
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_first_pass
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_first_pass
+msgid "Audit First Pass"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_has_history
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_has_history
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_has_history
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_has_history
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_has_history
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_has_history
+msgid "Audit Has History"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_has_rejection_history
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_has_rejection_history
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_has_rejection_history
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_has_rejection_history
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_has_rejection_history
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_has_rejection_history
+msgid "Audit Has Rejection History"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_last_rejection_date
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_last_rejection_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_last_rejection_date
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_last_rejection_date
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_last_rejection_date
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_last_rejection_date
+msgid "Audit Last Rejection Date"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_ir_attachment__audit_lock_reason
+#: model:ir.model.fields,field_description:audit_review_control.field_product_document__audit_lock_reason
+msgid "Audit Lock Reason"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_is_locked
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_is_locked
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_is_locked
+#: model:ir.model.fields,field_description:audit_review_control.field_ir_attachment__audit_locked
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_is_locked
+#: model:ir.model.fields,field_description:audit_review_control.field_product_document__audit_locked
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_is_locked
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_is_locked
+msgid "Audit Locked"
+msgstr "مقفل بواسطة المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_ir_attachment__audit_locked_at
+#: model:ir.model.fields,field_description:audit_review_control.field_product_document__audit_locked_at
+msgid "Audit Locked At"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_ir_attachment__audit_locked_by_id
+#: model:ir.model.fields,field_description:audit_review_control.field_product_document__audit_locked_by_id
+msgid "Audit Locked By"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_log_count
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_log_count
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_log_count
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_log_count
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_log_count
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_log_count
+msgid "Audit Log Count"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_review_logs
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_logs
+msgid "Audit Logs"
+msgstr "سجلات المراجعة"
+
+#. module: audit_review_control
+#: model:res.groups,name:audit_review_control.group_audit_manager
+msgid "Audit Manager"
+msgstr "مدير المراجعة"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Audit Manager Override"
+msgstr "تجاوز مدير المراجعة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit Manager deleted a transaction"
+msgstr "حذف مدير المراجعة حركة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit Manager reset override requires a reason."
+msgstr "تجاوز مدير المراجعة للإرجاع يتطلب سببا."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/wizard/audit_exception_action_wizard.py:0
+msgid "Audit Manager reset the audit state"
+msgstr "أعاد مدير المراجعة ضبط حالة المراجعة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/wizard/audit_exception_action_wizard.py:0
+msgid "Audit Manager unlocked rejected attachments"
+msgstr "ألغى مدير المراجعة قفل المرفقات المرفوضة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid ""
+"Audit Managers must provide a reason before deleting audited transactions."
+msgstr "يجب على مديري المراجعة إدخال سبب قبل حذف الحركات المراجعة."
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_note_count
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_note_count
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_note_count
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_note_count
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_note_count
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_note_count
+msgid "Audit Note Count"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_review_notes
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_notes
+msgid "Audit Notes"
+msgstr "ملاحظات المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_ir_attachment__audit_owner_model
+#: model:ir.model.fields,field_description:audit_review_control.field_product_document__audit_owner_model
+msgid "Audit Owner Model"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_ir_attachment__audit_owner_res_id
+#: model:ir.model.fields,field_description:audit_review_control.field_product_document__audit_owner_res_id
+msgid "Audit Owner Res"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_graph
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_pivot
+msgid "Audit Performance"
+msgstr "أداء المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_audit_performance_dashboard
+msgid "Audit Performance Dashboard"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_audit_performance_report
+msgid "Audit Performance Report"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_performance_report
+msgid "Audit Performance Reports"
+msgstr "تقارير أداء المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_re_review_requested_date
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_re_review_requested_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_re_review_requested_date
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_re_review_requested_date
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_re_review_requested_date
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_re_review_requested_date
+msgid "Audit Re Review Requested Date"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_rejection_count
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_rejection_count
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_rejection_count
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_rejection_count
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_rejection_count
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_rejection_count
+msgid "Audit Rejection Count"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_responsible_user_id
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_responsible_user_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_responsible_user_id
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_responsible_user_id
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_responsible_user_id
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_responsible_user_id
+msgid "Audit Responsible User"
+msgstr "المستخدم المسؤول عن المراجعة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_review_root
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_reject_wizard_form
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "Audit Review"
+msgstr "مراجعة التدقيق"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Audit Review Control"
+msgstr "التحكم في مراجعة التدقيق"
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_audit_review_mixin
+msgid "Audit Review Control Mixin"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_review_count
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_review_count
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_review_count
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_review_count
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_review_count
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_review_count
+msgid "Audit Review Count"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_audit_review_log
+msgid "Audit Review Log"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_audit_review_note
+msgid "Audit Review Note"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_review_state
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_review_state
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_review_state
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_review_state
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_review_state
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_review_state
+msgid "Audit Review Status"
+msgstr "حالة مراجعة التدقيق"
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_audit_reject_wizard
+msgid "Audit Review Wizard"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_reviewer_id
+#: model:res.groups,name:audit_review_control.group_audit_reviewer
+msgid "Audit Reviewer"
+msgstr "مراجع التدقيق"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_severity
+msgid "Audit Severity"
+msgstr "درجة خطورة المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_state
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_state
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_state
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_state
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_state
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_state
+msgid "Audit State"
+msgstr ""
+
+#. module: audit_review_control
+#: model:res.groups,name:audit_review_control.group_audit_user
+msgid "Audit User"
+msgstr "مستخدم المراجعة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_log.py:0
+msgid "Audit logs are immutable."
+msgstr "سجلات المراجعة غير قابلة للتعديل."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_log.py:0
+msgid "Audit logs cannot be deleted."
+msgstr "لا يمكن حذف سجلات المراجعة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit review completed."
+msgstr "اكتملت مراجعة التدقيق."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit review invalidated"
+msgstr "تم إبطال مراجعة التدقيق"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit review invalidated. A new review is required."
+msgstr "تم إبطال مراجعة التدقيق. يلزم إجراء مراجعة جديدة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_note.py:0
+msgid "Audit review notes cannot be deleted by normal users."
+msgstr "لا يمكن للمستخدمين العاديين حذف ملاحظات المراجعة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_note.py:0
+msgid "Audit review notes cannot be edited by normal users."
+msgstr "لا يمكن للمستخدمين العاديين تعديل ملاحظات المراجعة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit review passed"
+msgstr "تم اجتياز مراجعة التدقيق"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit review passed."
+msgstr "تم اجتياز مراجعة التدقيق."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit review rejected"
+msgstr "تم رفض مراجعة التدقيق"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit review rejected %s. Correct it, then request re-review."
+msgstr "تم رفض مراجعة التدقيق %s. صححها ثم اطلب إعادة المراجعة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Audit review rejected: %s"
+msgstr "تم رفض مراجعة التدقيق: %s"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "Auditing"
+msgstr "مراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__average_correction_time_hours
+msgid "Average Correction Time Hours"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_block_reset_reviewed
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Block Reset for Reviewed Documents"
+msgstr "منع إرجاع المستندات المراجعة إلى مسودة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__body
+msgid "Body"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_attachment_delete_wizard_form
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_exception_action_wizard_form
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_reject_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Chatter Notifications"
+msgstr "إشعارات المحادثات"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__code
+msgid "Code"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_note__note_type__comment
+msgid "Comment"
+msgstr "تعليق"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__company_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__company_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__company_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__company_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_review_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__corrected_within_sla
+msgid "Corrected Within Sla"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Corrected transaction needs re-review"
+msgstr "الحركة المصححة تحتاج إلى إعادة مراجعة"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Correction SLA"
+msgstr "مهلة التصحيح"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__correction_time_hours
+msgid "Correction Time Hours"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Correction activity assigned"
+msgstr "تم تعيين نشاط التصحيح"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Correction submitted for audit re-review."
+msgstr "تم إرسال التصحيح لإعادة مراجعة التدقيق."
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__create_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__create_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__create_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__create_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__create_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__create_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__create_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__create_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__create_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__create_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_error_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_error_category__severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_performance_report__error_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_reject_wizard__severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__error_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_error_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_error_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_error_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_error_severity__critical
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_severity__critical
+msgid "Critical"
+msgstr "حرجة"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_review_log_search
+msgid "Critical Errors"
+msgstr "أخطاء حرجة"
+
+#. module: audit_review_control
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_performance_dashboard
+msgid "Dashboard"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_attachment_delete_wizard_form
+msgid "Delete"
+msgstr "حذف"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_attachment_delete_wizard_form
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+msgid "Delete Locked Attachment"
+msgstr "حذف مرفق مقفل"
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_audit_attachment_delete_wizard
+msgid "Delete Locked Audit Attachment Wizard"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_exception_action_wizard__action_type__delete_transaction
+msgid "Delete Transaction"
+msgstr "حذف الحركة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_attachment.py:0
+msgid "Deleting locked rejected attachments requires a reason."
+msgstr "حذف المرفقات المرفوضة المقفلة يتطلب سببا."
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__description
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__description
+msgid "Description"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__details_json
+msgid "Details Json"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_ir_attachment__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__res_name
+msgid "Document"
+msgstr "المستند"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Document Locking"
+msgstr "قفل المستندات"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__document_name
+msgid "Document Name"
+msgstr ""
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_document_mismatch
+msgid "Document mismatch"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Document opened for correction"
+msgstr "تم فتح المستند للتصحيح"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Document reset to draft"
+msgstr "تم إرجاع المستند إلى مسودة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Document was reset to draft."
+msgstr "تم إرجاع المستند إلى مسودة."
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_state__draft
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_state__draft
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_state__draft
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_state__draft
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_enable_activities
+msgid "Enable Activities"
+msgstr "تفعيل الأنشطة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_enable_review
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Enable Audit Review"
+msgstr "تفعيل مراجعة التدقيق"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_enable_chatter_notifications
+msgid "Enable Chatter Notifications"
+msgstr "تفعيل إشعارات المحادثات"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_enable_error_categories
+msgid "Enable Error Categories"
+msgstr "تفعيل تصنيفات الأخطاء"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_enable_severity
+msgid "Enable Severity"
+msgstr "تفعيل درجة الخطورة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_enable_account_move
+msgid "Enable for Accounting Entries / Invoices"
+msgstr "التفعيل للقيود والفواتير المحاسبية"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_enable_mrp_production
+msgid "Enable for Manufacturing Orders"
+msgstr "التفعيل لأوامر التصنيع"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_enable_stock_picking
+msgid "Enable for Stock Pickings"
+msgstr "التفعيل لحركات المخزون"
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_error_categories
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_error_categories
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Error Categories"
+msgstr "تصنيفات الأخطاء"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__error_category_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__error_category_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__error_category_id
+msgid "Error Category"
+msgstr "تصنيف الخطأ"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__error_rate
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__error_rate
+msgid "Error Rate"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__error_severity
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__error_severity
+msgid "Error Severity"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+msgid "Exceptional Action"
+msgstr "إجراء استثنائي"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_note__note_type__exception_reason
+msgid "Exceptional Action Reason"
+msgstr "سبب الإجراء الاستثنائي"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_exception_action_wizard_form
+msgid "Exceptional Audit Action"
+msgstr "إجراء مراجعة استثنائي"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__exception_delete
+msgid "Exceptional Delete"
+msgstr "حذف استثنائي"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__exception_reset
+msgid "Exceptional Reset"
+msgstr "إعادة ضبط استثنائية"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__exception_unlock
+msgid "Exceptional Unlock"
+msgstr "إلغاء قفل استثنائي"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__first_pass_rate
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__first_pass_rate
+msgid "First Pass Rate"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_search
+msgid "Group by Category"
+msgstr "تجميع حسب التصنيف"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_search
+msgid "Group by Company"
+msgstr "تجميع حسب الشركة"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_search
+msgid "Group by Document Type"
+msgstr "تجميع حسب نوع المستند"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_search
+msgid "Group by Employee"
+msgstr "تجميع حسب الموظف"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_search
+msgid "Group by Month"
+msgstr "تجميع حسب الشهر"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_search
+msgid "Group by Reviewer"
+msgstr "تجميع حسب المراجع"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_search
+msgid "Group by Severity"
+msgstr "تجميع حسب الخطورة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_error_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_error_category__severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_performance_report__error_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_reject_wizard__severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__error_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_error_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_error_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_error_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_error_severity__high
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_severity__high
+msgid "High"
+msgstr "عالية"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_review_log_search
+msgid "High Severity"
+msgstr "خطورة عالية"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__id
+#: model:ir.model.fields,field_description:audit_review_control.field_ir_attachment__id
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__id
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__id
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__id
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__id
+msgid "ID"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__is_override
+msgid "Is Override"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_account_move
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__record_ref__account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_rejection_reason
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_rejection_reason
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_rejection_reason
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_rejection_reason
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_rejection_reason
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_rejection_reason
+msgid "Last Review Comment"
+msgstr "آخر تعليق مراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_last_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_last_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_last_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_last_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_last_reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_last_reviewer_id
+msgid "Last Reviewer"
+msgstr "آخر مراجع"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__write_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__write_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__write_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__write_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__write_uid
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__write_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__write_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__write_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__write_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__write_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,help:audit_review_control.field_audit_error_category__company_id
+msgid "Leave empty to make the category available to all companies."
+msgstr "اتركه فارغا لإتاحة التصنيف لكل الشركات."
+
+#. module: audit_review_control
+#: model:ir.model.fields,help:audit_review_control.field_audit_error_category__applicable_model
+msgid "Leave empty when the category applies to all supported document types."
+msgstr "اتركه فارغا إذا كان التصنيف ينطبق على كل أنواع المستندات المدعومة."
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_enable_document_locking
+msgid "Lock Documents After Pass"
+msgstr "قفل المستندات بعد الاجتياز"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__lock_override
+msgid "Lock Override"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_attachment.py:0
+msgid "Locked attachment %s deleted by Audit Manager"
+msgstr "حذف مدير المراجعة المرفق المقفل %s"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_attachment.py:0
+msgid "Locked rejected attachments cannot be modified by normal users."
+msgstr "لا يمكن للمستخدمين العاديين تعديل المرفقات المرفوضة المقفلة."
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_error_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_error_category__severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_performance_report__error_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_reject_wizard__severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__error_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_error_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_error_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_error_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_error_severity__low
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_severity__low
+msgid "Low"
+msgstr "منخفضة"
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_mrp_production
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__record_ref__mrp_production
+msgid "Manufacturing Order"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_error_category__applicable_model__mrp_production
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_pending_mrp_productions
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_pending_rereview_mrp_productions
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_rejected_mrp_productions
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Manufacturing Orders"
+msgstr "أوامر التصنيع"
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_pending_rereview_mrp_productions
+msgid "Manufacturing Pending Re-reviews"
+msgstr "إعادة مراجعة تصنيع معلقة"
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_manufacturing_consumption_variance
+msgid "Manufacturing consumption variance"
+msgstr "فرق في استهلاك التصنيع"
+
+#. module: audit_review_control
+#: model:ir.model.fields,help:audit_review_control.field_audit_error_category__is_missing_document
+msgid "Marks categories used to track document-blocked transactions."
+msgstr "يميز التصنيفات المستخدمة لتتبع الحركات المتوقفة بسبب المستندات."
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_error_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_error_category__severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_performance_report__error_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_reject_wizard__severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__error_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_error_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_error_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_error_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_error_severity__medium
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_severity__medium
+msgid "Medium"
+msgstr "متوسطة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__missing_document_blocked
+msgid "Missing Document Blocked"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__missing_document_blocked_transactions
+msgid "Missing Document Blocked Transactions"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__is_missing_document
+msgid "Missing Document Category"
+msgstr "تصنيف مستند مفقود"
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_missing_purchase_order
+msgid "Missing purchase order"
+msgstr "أمر شراء مفقود"
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_missing_stock_receipt
+msgid "Missing stock receipt"
+msgstr "استلام مخزني مفقود"
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_missing_supporting_document
+msgid "Missing supporting document"
+msgstr "مستند داعم مفقود"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_review_log_search
+msgid "Model"
+msgstr "النموذج"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "NOT PASS"
+msgstr "غير مقبول"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "NOT REVIEWED"
+msgstr "غير مراجع"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__name
+msgid "Name"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__new_audit_state
+msgid "New Audit State"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Normal users cannot modify protected audit fields directly."
+msgstr "لا يمكن للمستخدمين العاديين تعديل حقول المراجعة المحمية مباشرة."
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_reject_wizard__result__not_pass
+msgid "Not Pass"
+msgstr "عدم اجتياز"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__not_passed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_review_state__not_passed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_review_state__not_passed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_review_state__not_passed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_review_state__not_passed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_review_state__not_passed
+msgid "Not Passed"
+msgstr "لم يجتز"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_review_state__not_reviewed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_review_state__not_reviewed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_review_state__not_reviewed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_review_state__not_reviewed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_review_state__not_reviewed
+msgid "Not Reviewed"
+msgstr "لم تتم المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__note_type
+msgid "Note Type"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_attachment.py:0
+msgid "Only Audit Managers may delete locked rejected attachments."
+msgstr "يمكن لمديري المراجعة فقط حذف المرفقات المرفوضة المقفلة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Only Audit Reviewers can perform audit review actions."
+msgstr "يمكن لمراجعي التدقيق فقط تنفيذ إجراءات المراجعة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Only documents open for correction can request re-review."
+msgstr "يمكن طلب إعادة المراجعة فقط للمستندات المفتوحة للتصحيح."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Only not passed documents can be opened for correction."
+msgstr "يمكن فتح المستندات غير المجتازة فقط للتصحيح."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Only rejected transactions can be returned to draft for correction."
+msgstr "يمكن إرجاع الحركات المرفوضة فقط إلى مسودة للتصحيح."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Only the responsible user or creator can request re-review."
+msgstr "يمكن للمستخدم المسؤول أو منشئ المستند فقط طلب إعادة المراجعة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid ""
+"Only the responsible user or creator may correct a rejected transaction."
+msgstr "يمكن للمستخدم المسؤول أو منشئ المستند فقط تصحيح الحركة المرفوضة."
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_review_state__open_for_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_review_state__open_for_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_review_state__open_for_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_review_state__open_for_correction
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_review_state__open_for_correction
+msgid "Open for Correction"
+msgstr "مفتوح للتصحيح"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__opened_for_correction
+msgid "Opened for Correction"
+msgstr "مفتوح للتصحيح"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__override_reason
+msgid "Override Reason"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Override Reason Required"
+msgstr "سبب التجاوز مطلوب"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "PASS"
+msgstr "مقبول"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "PENDING"
+msgstr "معلق"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_reject_wizard__result__pass
+msgid "Pass"
+msgstr "اجتياز"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_review_state__passed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_review_state__passed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_review_state__passed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_review_state__passed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_review_state__passed
+msgid "Passed"
+msgstr "تم الاجتياز"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__passed_first_time
+msgid "Passed First Time"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_pending_account_moves
+msgid "Pending Accounting Reviews"
+msgstr "مراجعات المحاسبة المعلقة"
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_pending_mrp_productions
+msgid "Pending Manufacturing Reviews"
+msgstr "مراجعات التصنيع المعلقة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__pending_re_review
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__pending_re_review
+msgid "Pending Re Review"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_review_state__pending_re_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_state__pending_re_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_review_state__pending_re_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_state__pending_re_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_review_state__pending_re_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_state__pending_re_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_review_state__pending_re_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_state__pending_re_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_review_state__pending_re_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_state__pending_re_review
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_search
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_review_log_search
+msgid "Pending Re-review"
+msgstr "بانتظار إعادة المراجعة"
+
+#. module: audit_review_control
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_pending_re_reviews
+msgid "Pending Re-reviews"
+msgstr "إعادة مراجعة معلقة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_state__pending_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_state__pending_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_state__pending_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_state__pending_review
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_state__pending_review
+msgid "Pending Review"
+msgstr "مراجعة معلقة"
+
+#. module: audit_review_control
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_pending_reviews
+msgid "Pending Reviews"
+msgstr "مراجعات معلقة"
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_pending_stock_pickings
+msgid "Pending Stock Reviews"
+msgstr "مراجعات المخزون المعلقة"
+
+#. module: audit_review_control
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_performance_report
+msgid "Performance Reports"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__previous_audit_state
+msgid "Previous Audit State"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_purchase_order
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__record_ref__purchase_order
+msgid "Purchase Order"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_error_category__applicable_model__purchase_order
+msgid "Purchase Orders"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__re_review_requested_date
+msgid "Re Review Requested Date"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__re_review_requested
+msgid "Re-review Requested"
+msgstr "تم طلب إعادة المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__reason
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__reason
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__reason
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__reason
+msgid "Reason"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__rejected
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_report_search
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_state__rejected_correction_allowed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_state__rejected_correction_allowed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_state__rejected_correction_allowed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_state__rejected_correction_allowed
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_state__rejected_correction_allowed
+msgid "Rejected - Correction Allowed"
+msgstr "مرفوض - التصحيح مسموح"
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_rejected_account_moves
+msgid "Rejected Accounting Documents"
+msgstr "مستندات محاسبية مرفوضة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__rejected_again
+msgid "Rejected Again"
+msgstr "تم الرفض مرة أخرى"
+
+#. module: audit_review_control
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_rejected_documents
+msgid "Rejected Documents"
+msgstr "مستندات مرفوضة"
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_rejected_mrp_productions
+msgid "Rejected Manufacturing Documents"
+msgstr "مستندات تصنيع مرفوضة"
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_rejected_stock_pickings
+msgid "Rejected Stock Documents"
+msgstr "مستندات مخزنية مرفوضة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__rejected_transactions
+msgid "Rejected Transactions"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__rejection_date
+msgid "Rejection Date"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__related_activity_id
+msgid "Related Activity"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_review_reports
+msgid "Reports"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "Request Re-review"
+msgstr "طلب إعادة المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__requested_re_review
+msgid "Requested Re-review"
+msgstr "طلب إعادة المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_override_reason_required
+msgid "Require Override Reason"
+msgstr "إلزام سبب التجاوز"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_require_rejection_comment
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Require Review Comment"
+msgstr "إلزام تعليق المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__res_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__res_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__res_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__res_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__res_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__res_id
+msgid "Res"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_attachment_delete_wizard__res_model
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_exception_action_wizard__res_model
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__res_model
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__res_model
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__res_model
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__res_model
+msgid "Res Model"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_exception_action_wizard__action_type__reset_audit_state
+msgid "Reset Audit State"
+msgstr "إعادة ضبط حالة المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_reset_invalidates_review
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Reset Invalidates Review"
+msgstr "الإرجاع إلى مسودة يبطل المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__reset_to_draft
+msgid "Reset to Draft"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Reset to draft is disabled for unreviewed documents."
+msgstr "الإرجاع إلى مسودة غير مفعل للمستندات غير المراجعة."
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__responsible_user_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__responsible_user_id
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_review_log_search
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Responsible user requested audit re-review"
+msgstr "طلب المستخدم المسؤول إعادة مراجعة التدقيق"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Responsible user returned transaction to draft for correction"
+msgstr "أرجع المستخدم المسؤول الحركة إلى مسودة للتصحيح"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__result
+msgid "Result"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "Return to Draft"
+msgstr "إرجاع إلى مسودة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__returned_to_draft
+msgid "Returned To Draft"
+msgstr "تم الإرجاع إلى مسودة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__res_config_settings__audit_review_timing__after_action
+msgid "Review After Posting / Validation / Done"
+msgstr "المراجعة بعد الترحيل / الاعتماد / الإتمام"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__res_config_settings__audit_review_timing__before_action
+msgid "Review Before Posting / Validation / Done"
+msgstr "المراجعة قبل الترحيل / الاعتماد / الإتمام"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__rejection_comment
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_reject_wizard_form
+msgid "Review Comment"
+msgstr "تعليق المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__account_move__audit_review_state__review_invalidated
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__review_invalidated
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_mixin__audit_review_state__review_invalidated
+#: model:ir.model.fields.selection,name:audit_review_control.selection__mrp_production__audit_review_state__review_invalidated
+#: model:ir.model.fields.selection,name:audit_review_control.selection__purchase_order__audit_review_state__review_invalidated
+#: model:ir.model.fields.selection,name:audit_review_control.selection__stock_picking__audit_review_state__review_invalidated
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_review_log_search
+msgid "Review Invalidated"
+msgstr "تم إبطال المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_note__note_type__review_note
+msgid "Review Note"
+msgstr "ملاحظة المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__review_passed
+msgid "Review Passed"
+msgstr "تم اجتياز المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__review_rejected
+msgid "Review Rejected"
+msgstr "تم رفض المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_review_timing
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Review Timing"
+msgstr "توقيت المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_reviewed_by_id
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_reviewed_by_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_reviewed_by_id
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_reviewed_by_id
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_reviewed_by_id
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_reviewed_by_id
+msgid "Reviewed By"
+msgstr "تمت المراجعة بواسطة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__reviewed_date
+msgid "Reviewed Date"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_account_bank_statement_line__audit_reviewed_date
+#: model:ir.model.fields,field_description:audit_review_control.field_account_move__audit_reviewed_date
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_mixin__audit_reviewed_date
+#: model:ir.model.fields,field_description:audit_review_control.field_mrp_production__audit_reviewed_date
+#: model:ir.model.fields,field_description:audit_review_control.field_purchase_order__audit_reviewed_date
+#: model:ir.model.fields,field_description:audit_review_control.field_stock_picking__audit_reviewed_date
+msgid "Reviewed On"
+msgstr "تاريخ المراجعة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__reviewed_transactions
+msgid "Reviewed Transactions"
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Reviewed documents cannot be reset to draft by normal users."
+msgstr "لا يمكن للمستخدمين العاديين إرجاع المستندات المراجعة إلى مسودة."
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_report__reviewer_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__reviewer_id
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_review_log_search
+msgid "Reviewer"
+msgstr "المراجع"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_error_category__severity
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_reject_wizard__severity
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_review_log_search
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Severity"
+msgstr "الخطورة"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__sla_compliance_rate
+msgid "Sla Compliance Rate"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.actions.act_window,name:audit_review_control.action_audit_pending_rereview_stock_pickings
+msgid "Stock Pending Re-reviews"
+msgstr "إعادة مراجعة مخزنية معلقة"
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__record_ref__stock_picking
+msgid "Stock Picking"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_error_category__applicable_model__stock_picking
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Stock Pickings"
+msgstr "حركات المخزون"
+
+#. module: audit_review_control
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_pending_rereview_stock_pickings
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_pending_stock_pickings
+#: model:ir.ui.menu,name:audit_review_control.menu_audit_rejected_stock_pickings
+msgid "Stock Transfers"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_review_log__action_type__submitted
+msgid "Submitted"
+msgstr "تم الإرسال"
+
+#. module: audit_review_control
+#: model:ir.model.constraint,message:audit_review_control.constraint_audit_error_category_audit_error_category_code_unique
+msgid "The category code must be unique."
+msgstr ""
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "The responsible user corrected %s and requested re-review."
+msgstr "صحح المستخدم المسؤول %s وطلب إعادة المراجعة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/wizard/audit_exception_action_wizard.py:0
+#: code:addons/audit_review_control/wizard/audit_reject_wizard.py:0
+msgid "The transaction no longer exists."
+msgstr "الحركة لم تعد موجودة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "This document cannot be rejected in its current audit state."
+msgstr "لا يمكن رفض هذا المستند في حالة المراجعة الحالية."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "This document has already passed audit review."
+msgstr "هذا المستند اجتاز مراجعة التدقيق بالفعل."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid ""
+"This document is locked after audit review and cannot be edited by normal "
+"users."
+msgstr ""
+"هذا المستند مقفل بعد مراجعة التدقيق ولا يمكن للمستخدمين العاديين تعديله."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/mrp_production.py:0
+msgid ""
+"This manufacturing order cannot be returned to draft by the audit workflow."
+msgstr "لا يمكن إرجاع أمر التصنيع هذا إلى مسودة من خلال مسار المراجعة."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "This model does not support returning to draft for correction."
+msgstr "هذا النموذج لا يدعم الإرجاع إلى مسودة للتصحيح."
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/stock_picking.py:0
+msgid "This stock transfer cannot be returned to draft by the audit workflow."
+msgstr "لا يمكن إرجاع حركة المخزون هذه إلى مسودة من خلال مسار المراجعة."
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__top_employee_id
+msgid "Top Employee"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__top_employee_error_rate
+msgid "Top Employee Error Rate"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__top_error_category_id
+msgid "Top Error Category"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__top_error_category_count
+msgid "Top Error Category Count"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_audit_performance_dashboard_form
+msgid "Top Indicators"
+msgstr "أهم المؤشرات"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_performance_dashboard__total_reviewed_transactions
+msgid "Total Reviewed Transactions"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__record_ref
+msgid "Transaction"
+msgstr "الحركة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Transaction rejected - correction required"
+msgstr "تم رفض الحركة - التصحيح مطلوب"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Transaction submitted for audit review"
+msgstr "تم إرسال الحركة لمراجعة التدقيق"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "Transactions with audit history cannot be deleted by normal users."
+msgstr "لا يمكن للمستخدمين العاديين حذف الحركات التي لها سجل مراجعة."
+
+#. module: audit_review_control
+#: model:ir.model,name:audit_review_control.model_stock_picking
+msgid "Transfer"
+msgstr ""
+
+#. module: audit_review_control
+#: model:ir.model.fields.selection,name:audit_review_control.selection__audit_exception_action_wizard__action_type__unlock_attachments
+msgid "Unlock Attachments"
+msgstr "إلغاء قفل المرفقات"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_log__user_id
+#: model:ir.model.fields,field_description:audit_review_control.field_audit_review_note__user_id
+msgid "User"
+msgstr ""
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "View Logs"
+msgstr "عرض السجلات"
+
+#. module: audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_move_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_mrp_production_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_purchase_order_form_audit_review_control
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_stock_picking_form_audit_review_control
+msgid "View Notes"
+msgstr "عرض الملاحظات"
+
+#. module: audit_review_control
+#: model:ir.model.fields,field_description:audit_review_control.field_res_config_settings__audit_warning_only_mode
+#: model:ir.model.fields.selection,name:audit_review_control.selection__res_config_settings__audit_review_timing__warning_only
+#: model_terms:ir.ui.view,arch_db:audit_review_control.view_res_config_settings_audit_review_control
+msgid "Warning-only Mode"
+msgstr "وضع التحذير فقط"
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_wrong_account
+msgid "Wrong account"
+msgstr "حساب غير صحيح"
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_wrong_analytic
+msgid "Wrong analytic account/project"
+msgstr "حساب تحليلي / مشروع غير صحيح"
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_wrong_price
+msgid "Wrong price"
+msgstr "سعر غير صحيح"
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_wrong_quantity
+msgid "Wrong quantity"
+msgstr "كمية غير صحيحة"
+
+#. module: audit_review_control
+#: model:audit.error.category,name:audit_review_control.audit_error_wrong_tax
+msgid "Wrong tax"
+msgstr "ضريبة غير صحيحة"
+
+#. module: audit_review_control
+#. odoo-python
+#: code:addons/audit_review_control/models/audit_review_mixin.py:0
+msgid "res_model"
+msgstr ""

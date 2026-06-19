@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_mrp_production_form_audit_review_control" model="ir.ui.view">
+        <field name="name">mrp.production.form.audit.review.control</field>
+        <field name="model">mrp.production</field>
+        <field name="inherit_id" ref="mrp.mrp_production_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <widget name="web_ribbon" title="PASS" bg_color="text-bg-success" invisible="audit_review_state != 'passed'"/>
+                <widget name="web_ribbon" title="NOT PASS" bg_color="text-bg-danger" invisible="audit_review_state not in ('not_passed', 'open_for_correction')"/>
+                <widget name="web_ribbon" title="ACCEPTED" bg_color="text-bg-info" invisible="audit_review_state != 'accepted_after_correction'"/>
+                <widget name="web_ribbon" title="PENDING" bg_color="text-bg-warning" invisible="audit_review_state != 'pending_re_review'"/>
+                <widget name="web_ribbon" title="NOT REVIEWED" bg_color="text-bg-secondary" invisible="audit_review_state not in ('not_reviewed', 'review_invalidated')"/>
+            </xpath>
+            <xpath expr="//header" position="inside">
+                <button name="action_audit_open_review_wizard" string="Auditing" type="object" class="btn-primary"
+                        groups="audit_review_control.group_audit_reviewer"
+                        context="{'default_result': 'pass'}"
+                        invisible="audit_review_state not in ('not_reviewed', 'review_invalidated', 'pending_re_review')"/>
+                <button name="action_audit_return_to_draft" string="Return to Draft" type="object"
+                        invisible="audit_review_state != 'open_for_correction'"/>
+                <button name="action_audit_request_re_review" string="Request Re-review" type="object" class="btn-primary"
+                        invisible="not audit_can_request_re_review"/>
+                <field name="audit_review_state" widget="statusbar" statusbar_visible="not_reviewed,open_for_correction,pending_re_review,passed,accepted_after_correction,review_invalidated"/>
+                <field name="audit_can_request_re_review" invisible="1"/>
+                <field name="audit_state" invisible="1"/>
+            </xpath>
+            <xpath expr="//sheet/notebook" position="inside">
+                <page string="Audit Review">
+                    <group>
+                        <group>
+                            <field name="audit_responsible_user_id"/>
+                            <field name="audit_reviewer_id"/>
+                            <field name="audit_reviewed_by_id" readonly="1"/>
+                            <field name="audit_last_reviewer_id" readonly="1"/>
+                            <field name="audit_error_category_id" readonly="1"/>
+                            <field name="audit_severity" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="audit_reviewed_date" readonly="1"/>
+                            <field name="audit_last_rejection_date" readonly="1"/>
+                            <field name="audit_re_review_requested_date" readonly="1"/>
+                            <field name="audit_correction_deadline" readonly="1"/>
+                            <field name="audit_is_locked" readonly="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="audit_rejection_reason" readonly="1"/>
+                    </group>
+                    <group>
+                        <button name="action_view_audit_logs" string="View Logs" type="object" class="oe_stat_button" icon="fa-history"/>
+                        <button name="action_view_audit_notes" string="View Notes" type="object" class="oe_stat_button" icon="fa-sticky-note"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,12 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_audit_error_category_user,audit.error.category user,model_audit_error_category,audit_review_control.group_audit_user,1,0,0,0
+access_audit_error_category_manager,audit.error.category manager,model_audit_error_category,audit_review_control.group_audit_manager,1,1,1,1
+access_audit_review_log_user,audit.review.log user,model_audit_review_log,audit_review_control.group_audit_user,1,0,0,0
+access_audit_review_log_manager,audit.review.log manager,model_audit_review_log,audit_review_control.group_audit_manager,1,0,0,0
+access_audit_review_note_user,audit.review.note user,model_audit_review_note,audit_review_control.group_audit_user,1,0,0,0
+access_audit_review_note_manager,audit.review.note manager,model_audit_review_note,audit_review_control.group_audit_manager,1,1,1,1
+access_audit_performance_report_user,audit.performance.report user,model_audit_performance_report,audit_review_control.group_audit_user,1,0,0,0
+access_audit_performance_dashboard_user,audit.performance.dashboard user,model_audit_performance_dashboard,audit_review_control.group_audit_user,1,0,0,0
+access_audit_reject_wizard_user,audit.reject.wizard user,model_audit_reject_wizard,audit_review_control.group_audit_reviewer,1,1,1,1
+access_audit_attachment_delete_wizard_manager,audit.attachment.delete.wizard manager,model_audit_attachment_delete_wizard,audit_review_control.group_audit_manager,1,1,1,1
+access_audit_exception_action_wizard_manager,audit.exception.action.wizard manager,model_audit_exception_action_wizard,audit_review_control.group_audit_manager,1,1,1,1
