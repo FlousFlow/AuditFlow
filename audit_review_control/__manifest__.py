@@ -1,6 +1,6 @@
 {
     "name": "Audit Review Control",
-    "version": "19.0.1.0.2",
+    "version": "19.0.1.0.3",
     "summary": "Internal audit review workflow, correction control, and audit reporting",
     "description": """
 Audit Review Control adds a controlled internal review workflow for accounting,
@@ -45,6 +45,7 @@ Key capabilities:
         "views/audit_review_menu.xml",
     ],
     "images": [
+        "static/description/images/cover_screenshot.png",
         "static/description/images/pending_reviews_screenshot.png",
         "static/description/images/review_passed.png",
         "static/description/images/review_accepted_after_correction.png",

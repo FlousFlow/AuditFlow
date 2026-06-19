@@ -61,6 +61,11 @@ class TestStaticContract(unittest.TestCase):
         manifest = ast.literal_eval(self._read("__manifest__.py"))
         images = manifest.get("images", [])
         self.assertTrue(images, "Odoo Apps requires a cover image in manifest['images']")
+        self.assertEqual(
+            images[0],
+            "static/description/images/cover_screenshot.png",
+            "The branded cover must be the first Odoo Apps image",
+        )
         self.assertTrue(images[0].endswith("_screenshot.png"))
         for image in images:
             image_path = MODULE_DIR / image
@@ -77,6 +82,38 @@ class TestStaticContract(unittest.TestCase):
             src = image["src"]
             self.assertFalse(src.startswith(("http://", "https://", "//")))
             self.assertTrue((MODULE_DIR / "static" / "description" / src).exists())
+
+    def test_apps_description_uses_odoo_store_safe_markup(self):
+        source = self._read("static/description/index.html")
+        for unsupported in (
+            "<!DOCTYPE",
+            "<html",
+            "<head",
+            "<body",
+            "<style",
+            ":root",
+            "var(--",
+        ):
+            self.assertNotIn(unsupported, source)
+        for required_class in (
+            'class="oe_container',
+            'class="oe_row',
+            'class="oe_slogan',
+            'class="oe_picture oe_screenshot',
+        ):
+            self.assertIn(required_class, source)
+
+    def test_apps_description_is_a_well_formed_fragment(self):
+        source = self._read("static/description/index.html")
+        try:
+            ET.fromstring(f"<root>{source}</root>")
+        except ET.ParseError as error:
+            self.fail(f"Odoo Apps description must be a well-formed fragment: {error}")
+
+    def test_apps_description_uses_encoding_safe_separators(self):
+        source = self._read("static/description/index.html")
+        self.assertNotIn("·", source)
+        self.assertIn("&#183;", source)
 
     def test_copyright_documentation_identifies_flous_flow(self):
         copyright_source = self._read("docs/COPYRIGHT.md")
