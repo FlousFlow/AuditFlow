@@ -1,10 +1,21 @@
 import ast
 import unittest
+from html.parser import HTMLParser
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
 
 MODULE_DIR = Path(__file__).resolve().parents[1]
+
+
+class ImageReferenceParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.images = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "img":
+            self.images.append(dict(attrs))
 
 
 class TestStaticContract(unittest.TestCase):
@@ -45,6 +56,27 @@ class TestStaticContract(unittest.TestCase):
         self.assertIn("Audit Review Control", index_path.read_text(encoding="utf-8"))
         self.assertTrue(icon_path.exists(), "static/description/icon.png is required for Odoo Apps")
         self.assertEqual(icon_path.read_bytes()[:8], b"\x89PNG\r\n\x1a\n")
+
+    def test_manifest_declares_odoo_apps_cover_and_gallery(self):
+        manifest = ast.literal_eval(self._read("__manifest__.py"))
+        images = manifest.get("images", [])
+        self.assertTrue(images, "Odoo Apps requires a cover image in manifest['images']")
+        self.assertTrue(images[0].endswith("_screenshot.png"))
+        for image in images:
+            image_path = MODULE_DIR / image
+            self.assertTrue(image_path.exists(), f"Missing manifest image: {image}")
+            self.assertEqual(image_path.read_bytes()[:8], b"\x89PNG\r\n\x1a\n")
+
+    def test_apps_description_references_available_local_images(self):
+        parser = ImageReferenceParser()
+        parser.feed(self._read("static/description/index.html"))
+        self.assertGreaterEqual(len(parser.images), 6)
+        for image in parser.images:
+            self.assertIn("src", image)
+            self.assertTrue(image.get("alt", "").strip())
+            src = image["src"]
+            self.assertFalse(src.startswith(("http://", "https://", "//")))
+            self.assertTrue((MODULE_DIR / "static" / "description" / src).exists())
 
     def test_copyright_documentation_identifies_flous_flow(self):
         copyright_source = self._read("docs/COPYRIGHT.md")

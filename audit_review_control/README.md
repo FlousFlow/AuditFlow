@@ -21,3 +21,12 @@ Copyright (c) 2026 Flous Flow. All rights reserved.
 
 OPL-1, as declared in `__manifest__.py`.
 
+## Odoo Apps Store Media
+
+The Odoo Apps cover and screenshot gallery are declared in the manifest under
+`images` and stored in `static/description/images/`. The first declared image,
+`pending_reviews_screenshot.png`, is the cover image used by the Odoo Apps
+scanner.
+
+After pushing a media or manifest update, request a repository re-scan from the
+Odoo Apps submission page so cached listing metadata is refreshed.
